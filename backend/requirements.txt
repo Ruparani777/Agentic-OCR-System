@@ -1,0 +1,26 @@
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pydantic==2.5.3
+
+# OCR Engines
+paddleocr==2.7.0
+paddlepaddle==2.6.0
+
+# Image Processing
+pillow==10.2.0
+opencv-python==4.9.0.80
+numpy==1.26.3
+
+# Anthropic API
+anthropic==0.18.0
+
+# Utilities
+python-dotenv==1.0.0
+aiofiles==23.2.1
+
+# Optional: Advanced features
+# transformers==4.37.0
+# torch==2.1.2
+# langgraph==0.0.20
